@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ORIA JEWELS base */
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply font-body text-neutral-700 bg-white antialiased; }
+  h1,h2,h3,.display { @apply font-display text-ink; }
+}
+
+@layer components {
+  .container-oria { @apply max-w-[1500px] mx-auto px-6 lg:px-8; }
+  .btn { @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full text-[14.5px] font-medium transition-all duration-300; }
+  .btn-primary { @apply bg-ink text-white  hover:-translate-y-px hover:shadow-lux; }
+  .btn-gold { @apply bg-gold text-white hover:bg-gold-dark; }
+  .btn-outline { @apply border-[1.5px] border-ink text-ink hover:bg-ink hover:text-white; }
+  .card-lux { @apply bg-white border border-[#e7e2d8] rounded-lux overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-lux-lg; }
+  .eyebrow { @apply text-gold-dark uppercase tracking-[1.8px] text-xs; }
+}
+/* ================= Hero Animation ================= */
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(60px);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.delay-1 {
+  animation-delay: 0.2s;
+}
+
+.delay-2 {
+  animation-delay: 0.4s;
+}
+
+.delay-3 {
+  animation-delay: 0.6s;
+}
+
+.delay-4 {
+  animation-delay: 0.8s;
+}
+
+.delay-5 {
+  animation-delay: 1s;
+}
+
+.delay-6 {
+  animation-delay: 1.2s;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Image Zoom */
+
+.zoom-in {
+  animation: zoomImage 1.5s ease forwards;
+}
+
+@keyframes zoomImage {
+  from {
+    transform: scale(1.15);
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Floating Badge */
+
+.float {
+  animation: floating 3s ease-in-out infinite;
+}
+
+@keyframes floating {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+.product-card {
+  animation: fadeUp .8s ease both;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
